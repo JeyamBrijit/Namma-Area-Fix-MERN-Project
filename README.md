@@ -92,77 +92,7 @@ Namma-Area-Fix-MERN-Project/
 └── README.md
 ```
 
-## ⚙️ Installation and Setup
 
-### Prerequisites
-
-Install the following:
-
-- Node.js
-- npm
-- MongoDB or MongoDB Atlas
-- Git
-
-### 1. Clone the Repository
-
-```bash
-git clone https://github.com/JeyamBrijit/Namma-Area-Fix-MERN-Project.git
-```
-
-### 2. Navigate to the Project
-
-```bash
-cd Namma-Area-Fix-MERN-Project
-```
-
-### 3. Install Dependencies
-
-```bash
-npm install
-```
-
-If your project uses separate client and server dependencies, install them too:
-
-```bash
-cd client
-npm install
-cd ../server
-npm install
-```
-
-### 4. Configure Environment Variables
-
-Create a `.env` file inside the server directory.
-
-```env
-PORT=5000
-MONGO_URI=your_mongodb_connection_string
-JWT_SECRET=your_secret_key
-```
-
-Add any other environment variables required by your application.
-
-**Important:** Never commit your `.env` file, database credentials, or API keys to GitHub.
-
-### 5. Start the Backend
-
-```bash
-cd server
-npm run dev
-```
-
-### 6. Start the Frontend
-
-Open another terminal:
-
-```bash
-cd client
-npm run dev
-```
-
-Open the local URL displayed by Vite, usually:
-
-`http://localhost:5173`
 
 ## 🔄 Complaint Management Workflow
 
