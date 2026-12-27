@@ -1,15 +1,8 @@
+
 {
-  "name": "namma-area-fix-api",
+  "name": "namma-area-fix",
   "version": "1.0.0",
-  "type": "module",
-  "engines": {
-    "node": "22.x"
-  },
-  "scripts": {
-    "dev": "nodemon src/server.js",
-    "start": "node src/server.js"
-  }
-}
+  "private": true,
   "scripts": {
     "install:all": "npm install --prefix server && npm install --prefix client",
     "dev": "concurrently \"npm run dev --prefix server\" \"npm run dev --prefix client\"",
@@ -20,3 +13,4 @@
     "concurrently": "^9.1.2"
   }
 }
+
