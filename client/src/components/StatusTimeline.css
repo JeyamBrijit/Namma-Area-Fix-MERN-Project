@@ -1,0 +1,49 @@
+.status-timeline {
+  display: flex;
+  justify-content: space-between;
+  align-items: flex-start;
+  gap: 8px;
+  margin: 25px 0;
+}
+
+.timeline-step {
+  flex: 1;
+  text-align: center;
+  position: relative;
+  color: #94a3b8;
+  font-size: 12px;
+}
+
+.timeline-circle {
+  width: 32px;
+  height: 32px;
+  margin: 0 auto 9px;
+  border-radius: 50%;
+  background: #e2e8f0;
+  color: #64748b;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  font-weight: bold;
+}
+
+.timeline-step.active {
+  color: #059669;
+  font-weight: 600;
+}
+
+.timeline-step.active .timeline-circle {
+  background: #059669;
+  color: white;
+}
+
+@media (max-width: 480px) {
+  .timeline-step {
+    font-size: 10px;
+  }
+
+  .timeline-circle {
+    width: 27px;
+    height: 27px;
+  }
+}

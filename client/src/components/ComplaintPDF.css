@@ -1,0 +1,33 @@
+.complaint-pdf-btn {
+  background: #1677d2;
+  color: white;
+  padding: 12px 20px;
+  border: none;
+  border-radius: 8px;
+  font-size: 14px;
+  font-weight: 600;
+  cursor: pointer;
+  transition: 0.3s;
+}
+
+.complaint-pdf-btn:hover {
+  background: #095ca8;
+  transform: translateY(-2px);
+}
+
+.complaint-pdf-btn {
+  background: #1677d2;
+  color: white;
+  padding: 12px 20px;
+  border: none;
+  border-radius: 8px;
+  font-size: 14px;
+  font-weight: 600;
+  cursor: pointer;
+  transition: 0.3s;
+}
+
+.complaint-pdf-btn:hover {
+  background: #095ca8;
+  transform: translateY(-2px);
+}
