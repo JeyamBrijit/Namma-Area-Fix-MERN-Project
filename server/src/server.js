@@ -15,11 +15,34 @@ import chatRoutes from "./routes/chat.js";
 const app = express();
 const __dirname = path.dirname(fileURLToPath(import.meta.url));
 app.use(helmet({ crossOriginResourcePolicy: { policy: "cross-origin" } }));
-app.use(
-  cors({
-    origin: process.env.CLIENT_URL?.split(",") || "http://localhost:5173",
-  }),
-);
+// 1. Allowed frontend URLs
+const allowedOrigins = [
+  "https://namma-area-fix-mern-project.vercel.app",
+  "http://localhost:5173",
+  "http://10.202.223.4:5173",
+  ...(process.env.CLIENT_URL || "")
+    .split(",")
+    .map((url) => url.trim())
+    .filter(Boolean),
+];
+
+// 2. CORS configuration
+const corsOptions = {
+  origin: (origin, callback) => {
+    if (!origin || allowedOrigins.includes(origin)) {
+      callback(null, true);
+    } else {
+      callback(new Error(`CORS blocked origin: ${origin}`));
+    }
+  },
+
+  credentials: true,
+  methods: ["GET", "POST", "PUT", "PATCH", "DELETE", "OPTIONS"],
+  allowedHeaders: ["Content-Type", "Authorization"],
+};
+
+// 3. Enable CORS
+app.use(cors(corsOptions));
 app.use(express.json({ limit: "1mb" }));
 app.use(morgan("dev"));
 app.use("/uploads", express.static(path.resolve(__dirname, "../uploads")));
